@@ -1,0 +1,9 @@
+{
+  "development": {
+    "username": "postgres",
+    "password": "Manavpsql",
+    "database": "ticketBooking_db",
+    "host": "127.0.0.1",
+    "dialect": "postgres"
+  }
+}
